@@ -4,11 +4,11 @@ defaultTargets = ["BanachTarski", "GeometricTarget"]
 
 [[lean_lib]]
 name = "BanachTarski"
-globs = ["BanachTarski.+"]
+globs = ["BanachTarski.*"]
 
 [[lean_lib]]
 name = "GeometricTarget"
-globs = ["GeometricTarget.+"]
+globs = ["GeometricTarget.*"]
 
 [[require]]
 name = "mathlib"
