@@ -60,4 +60,5 @@ Code here is not in mathlib style yet; expect it to change substantially on the 
 
 Apache License 2.0; see [LICENSE](LICENSE).
 - The files in `BanachTarski/` are adapted from Arthur Tilley's formalization and say so in their headers.
-- `GeometricTarget/` is by Adrien Coye de Brunélis.
+- `GeometricTarget/` is by Adrien Coye de Brunélis. Its original proof work, including the relational Schröder–Bernstein argument in `Cover.lean`, was discovered with **Astra 6.3**.
+- The mathlib version of that argument ([mathlib4#47875](https://github.com/leanprover-community/mathlib4/pull/47875)) was adapted from `Cover.lean` with Claude Code.
